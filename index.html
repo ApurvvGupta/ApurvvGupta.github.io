@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apurv Gupta</title>
-<meta name="claude:search" content="Professional portfolio of an early-career engineer focused on time-series forecasting and predictive maintenance. A short homepage lists selected work, experience, research and leadership, and each project opens into an engineering case study with real results, decisions and limitations. Editorial, minimalist layout on an off-white page with near-black type and one blue accent.">
+
 <meta name="description" content="Apurv Gupta, final-year Mathematics and Computing student at RGIPT. Time-series forecasting and predictive maintenance on real sensor and demand data.">
 <meta property="og:title" content="Apurv Gupta, time-series forecasting and predictive maintenance">
-<meta property="og:description" content="Selected work, engineering case studies, research and experience.">
+<meta property="og:description" content="Explore corporate cash forecasts, air travel demand, machine monitoring, gait research and credit risk.">
 <meta property="og:type" content="profile">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Apurv Gupta","email":"mailto:apurvvgupta@gmail.com","affiliation":{"@type":"CollegeOrUniversity","name":"Rajiv Gandhi Institute of Petroleum Technology"},"knowsAbout":["Time-series forecasting","Predictive maintenance","Anomaly detection","Machine learning","Python","SQL"],"sameAs":["https://github.com/ApurvvGupta","https://www.linkedin.com/in/apurv-gupta-1a9938240/"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#141414);--paper:light-dark(#fffdf9,#1b1b1b);--ink:light-dark(#151515,#ecebe8);--mute:light-dark(#5d5a55,#a3a09a);--line:light-dark(#dcd8cf,#2e2d2b);--acc:light-dark(#1d4ed8,#8fb1ff);--bar:light-dark(#2a2926,#cfcdc8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -42,14 +42,6 @@ header.top nav{display:flex;gap:4px 20px;flex-wrap:wrap;font-size:15px}
 header.top nav a{color:var(--ink);text-decoration:none;padding:8px 0}header.top nav a:hover{color:var(--acc)}
 @media(max-width:700px){header.top{position:static}}
 </style>
-<header class="top"><div class="w">
- <b><a href="#home">Apurv Gupta</a></b>
- <nav aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-</div></header>
-
-<main id="main">
-<div id="home-view">
-
 <style>
 .hero{padding-block:clamp(40px,7vw,96px) clamp(32px,5vw,64px);border-bottom:1px solid var(--line)}
 .hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:end}
@@ -65,100 +57,6 @@ header.top nav a{color:var(--ink);text-decoration:none;padding:8px 0}header.top 
 .r em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
 @media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="hero" id="home" aria-labelledby="h-pos"><div class="w">
- <div>
-  <h1 class="pos" id="h-pos">Time-series forecasting and predictive maintenance, built as working software.</h1>
-  <p class="intro">I build forecasting and fault-detection systems on real sensor and demand data, test them so the numbers can be trusted, and ship them as services. Research at IIT Kharagpur; Top 8 nationally at the Qualcomm Snapdragon Hackathon.</p>
-  <p class="edu">Apurv Gupta · B.Tech Mathematics and Computing, Rajiv Gandhi Institute of Petroleum Technology · graduating May 2027</p>
-  <div class="acts"><a class="btn p" href="#work">View selected work</a></div>
-  <div class="ext"><a href="https://github.com/ApurvvGupta">GitHub</a><a href="https://www.linkedin.com/in/apurv-gupta-1a9938240/">LinkedIn</a><a href="mailto:apurvvgupta@gmail.com">apurvvgupta@gmail.com</a></div>
- </div>
- <figure class="fig" aria-labelledby="f1"><h3 id="f1">Forecast error by model, daily US air travel</h3><p>sMAPE over 6 walk-forward test windows. Lower is better. From my demand forecasting project.</p><div id="hbars"></div></figure>
-</div></section>
-
-<style>
-.sec{padding-block:clamp(40px,6vw,80px);border-bottom:1px solid var(--line)}
-.sec>.w>h2{font-size:clamp(26px,3vw,34px);margin-bottom:8px}
-.sec .lede{color:var(--mute);margin-bottom:28px}
-.item{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(16px,4vw,56px);padding-block:26px;border-top:1px solid var(--line)}
-.item h3{font-size:21px;margin-bottom:6px}.item .meta{font-size:14px;color:var(--mute)}
-.item .res{font-weight:600;margin-bottom:8px}
-.item .tech{font-size:14px;color:var(--mute);margin-bottom:10px}
-.more{font-weight:500;text-decoration:none}.more:hover{text-decoration:underline}
-@media(max-width:760px){.item{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="sec" id="work" aria-labelledby="h-work"><div class="w">
- <h2 id="h-work">Selected work</h2>
- <p class="lede">Four projects, chosen for relevance to forecasting and industrial data roles. Each opens into a full case study.</p>
- <div id="worklist"></div>
-</div></section>
-
-<section class="sec" id="experience" aria-labelledby="h-exp"><div class="w">
- <h2 id="h-exp">Experience</h2>
- <p class="lede">Most recent first.</p>
- <div id="explist"></div>
-</div></section>
-
-<style>
-.pub{padding-block:24px;border-top:1px solid var(--line)}
-.pub h3{font-size:19px;margin-bottom:6px;max-width:60ch}
-.pub .st{font-size:14px;color:var(--mute);margin-bottom:12px}
-.pub dl{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:6px 18px;margin:0;font-size:16px}
-.pub dt{color:var(--mute)}.pub dd{margin:0;max-width:66ch}
-@media(max-width:600px){.pub dl{grid-template-columns:minmax(0,1fr)}.pub dt{margin-top:6px}}
-</style>
-<section class="sec" id="research" aria-labelledby="h-res"><div class="w">
- <h2 id="h-res">Research</h2>
- <p class="lede">Both papers are accepted at IEEE India Council conferences. Proceedings links will be added once they are published.</p>
- <div class="pub">
-  <h3>FootTrain: A Real-Time Foot Kinematic Retraining System to Improve Minimum Toe Clearance in Individuals Wearing a Walker Boot</h3>
-  <p class="st">23rd IEEE India Council International Conference (INDICON 2026) · Accepted for presentation</p>
-  <dl>
-   <dt>Problem</dt><dd>People in a walker boot tend to lift the foot less, which raises the risk of tripping.</dd>
-   <dt>Method</dt><dd>A wearable IMU system gives haptic feedback during walking; gait parameters from Xsens motion capture are compared before and after retraining with paired tests.</dd>
-   <dt>Findings</dt><dd>Across 6 participants, minimum toe clearance rose 58% (p = 0.009) and foot progression angle 39.8% (p &lt; 0.001). <a href="#gait">See the data pipeline case study</a>.</dd>
-  </dl>
- </div>
- <div class="pub">
-  <h3>An Explainable Multi-Objective Optimization Approach for Efficient EV Charging Infrastructure Planning</h3>
-  <p class="st">7th IEEE India Council International Subsections Conference (INDISCON 2026) · Accepted</p>
-  <dl>
-   <dt>Problem</dt><dd>Choosing charging sites that cover the most demand without spreading the network too thin.</dd>
-   <dt>Method</dt><dd>Weighted K-Means groups national EV demand into 150 centroids; NSGA-II searches 1,205 candidate sites under a coverage constraint; ML surrogate models speed up evaluation and SHAP explains site value.</dd>
-   <dt>Findings</dt><dd>371 Pareto-optimal plans instead of one answer; the chosen plan covers 86.9% of demand, benchmarked against 5 baseline methods.</dd>
-  </dl>
- </div>
-</div></section>
-
-<style>
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
-.list{list-style:none;padding:0;margin:0}.list li{padding:12px 0;border-top:1px solid var(--line)}
-.list b{display:block}.list span{font-size:15px;color:var(--mute)}
-.skills{display:grid;grid-template-columns:9em minmax(0,1fr);gap:8px 18px;font-size:16px;margin:0}
-.skills dt{color:var(--mute)}.skills dd{margin:0}
-@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.skills{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="sec" id="about" aria-labelledby="h-about"><div class="w two">
- <div>
-  <h2 id="h-about" style="font-size:clamp(26px,3vw,34px);margin-bottom:14px">About</h2>
-  <p>I study Mathematics and Computing at RGIPT, an Institute of National Importance focused on energy. The courses I lean on most are time series forecasting, stochastic processes, probability and statistics, and databases.</p>
-  <p>What I enjoy is the full path from raw data to something a team can rely on: a clean pipeline, a fair test against a simple baseline, honest uncertainty, and a service someone can call. I am looking for an internship in time-series modelling, predictive maintenance or industrial data science.</p>
-  <h3 style="font-size:18px;margin:26px 0 12px">Tools I use</h3>
-  <dl class="skills">
-   <dt>Languages</dt><dd>Python, SQL, C++, Java</dd>
-   <dt>Time series</dt><dd>statsmodels (SARIMAX, ETS), LightGBM, PyTorch (GRU), Chronos-Bolt, conformal prediction, hierarchical reconciliation</dd>
-   <dt>ML and data</dt><dd>pandas, NumPy, SciPy, scikit-learn, ONNX, SQLite, PostgreSQL, MongoDB</dd>
-   <dt>Engineering</dt><dd>FastAPI, Spring Boot, Docker, Git, GitHub Actions, pytest, Streamlit</dd>
-  </dl>
- </div>
- <div>
-  <h2 style="font-size:clamp(26px,3vw,34px);margin-bottom:14px">Leadership and recognition</h2>
-  <ul class="list" id="lead"></ul>
- </div>
-</div></section>
-
-</div>
-
 <style>
 .cs{padding-block:clamp(32px,5vw,64px)}
 .cs .back{display:inline-block;margin-bottom:22px;font-size:15px;text-decoration:none}
@@ -192,22 +90,48 @@ header.top nav a{color:var(--ink);text-decoration:none;padding:8px 0}header.top 
 @media(max-width:760px){.cs .body{grid-template-columns:minmax(0,1fr)}.cs .body h2{padding-top:24px}.cs .body>div{padding-top:6px}.arch{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.r,.db{grid-template-columns:7.6em minmax(0,1fr) 3.2em}.db{grid-template-columns:7.6em minmax(0,1fr)}}
 </style>
-<div id="case-view" hidden><article class="cs"><div class="w" id="case"></div></article></div>
 
 <style>
-footer{background:var(--ink);color:var(--bg);padding-block:clamp(36px,5vw,64px)}
-footer h2{font-size:clamp(24px,3vw,32px);margin-bottom:10px}footer p{color:var(--bg);opacity:.85}
-footer a{color:var(--bg)}footer .btn{border-color:var(--bg);color:var(--bg)}footer .btn.p{background:var(--bg);color:var(--ink)}
+:root{color-scheme:light;--bg:white;--ink:#172431;--acc:#004eb3;--mute:#506174;--paper:#f5f8fa;--line:#d5dce1;--bar:#91a2b4}
+body{font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+.w{max-width:1280px}a{text-underline-offset:4px}button,select,input{font:inherit;cursor:pointer;accent-color:var(--acc)}
+#home,.bio,.menu,.plothead,.contact{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+#home{padding:22px 0;border-bottom:1px solid var(--ink)}#home a,.menu button{text-decoration:none;color:var(--ink)}
+#home b{font-size:21px;letter-spacing:-.04em}#home nav a{margin-left:20px;font-size:15px}
+.bio{padding:36px 0 42px}.bio p{font-size:18px;max-width:55ch;margin:0}.bio a{font-size:15px}
+.menu{border-bottom:1px solid var(--line);gap:0;justify-content:flex-start}
+.menu button{background:none;padding:14px 0;margin-right:36px;border:0;border-bottom:3px solid transparent;font-weight:500}
+.menu button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+.stage{display:grid;grid-template-columns:4fr 6fr;align-items:center;gap:5vw;padding:48px 0 60px}
+.stage h1,.cs h1,.contact h2{font:normal clamp(38px,4.2vw,62px)/1.05 Georgia,serif;letter-spacing:-.045em;text-wrap:balance;margin:14px 0 22px}
+.stage p{font-size:17px;line-height:1.63;margin:0 0 22px}
+.tag{font:600 12px/1.5 monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--acc)}
+#detail{font-weight:600}.sheet{background:#f2f6fa;padding:clamp(18px,2.4vw,36px);margin:0}
+.plothead{font-weight:600;gap:10px;margin-bottom:20px}
+select{background:white;border:1px solid #9baebf;padding:7px;font-size:14px;color:var(--ink)}
+#plot .r{grid-template-columns:11em 1fr 4.6em;margin:12px 0;font-size:13px}
+#plot .r i{height:12px}.sheet figcaption{margin-top:20px;color:var(--mute);font-size:14px}
+#plot svg{width:100%;display:block}#plot input{width:100%}
+#plot label{display:block;font-weight:500;margin-top:10px}
+.contact{border-top:1px solid var(--ink);padding:35px 0 48px}.contact h2{font-size:34px;margin:0 0 12px}.contact p{max-width:60ch;margin:0}.contact a{display:block;margin:6px 0}
+button:hover,a:hover{text-decoration:underline!important}*:focus-visible{outline:3px solid #b55c12;outline-offset:3px}
+@media(max-width:900px){.stage{grid-template-columns:1fr;padding:30px 0;gap:28px}.menu button{margin:0 18px 0 0}.bio{padding:22px 0}.stage h1{max-width:20ch}.stage p{max-width:58ch}}
+@media(max-width:560px){#home nav a{margin:0 0 0 12px;font-size:14px}.menu{display:grid;grid-template-columns:1fr 1fr}.menu button{font-size:14px;text-align:left;padding:9px 0;margin:0}.bio p,.stage p{font-size:16px}#plot .r{grid-template-columns:8em 1fr 4.4em;gap:5px;font-size:12px}.cs figure{padding:10px}.cs .r{font-size:12px;gap:4px}.contact{display:block}.contact p{margin-bottom:20px}}
 </style>
-<footer id="contact"><div class="w">
- <h2>Contact</h2>
- <p>The fastest way to reach me is email: apurvvgupta@gmail.com.</p>
- <div class="acts" style="margin-top:16px"><a class="btn p" href="mailto:apurvvgupta@gmail.com">Email</a><a class="btn" href="https://www.linkedin.com/in/apurv-gupta-1a9938240/">LinkedIn</a><a class="btn" href="https://github.com/ApurvvGupta">GitHub</a></div>
- <p class="sm" style="margin-top:22px;opacity:.65">Last updated December 2026. Every figure on this site comes from my own project outputs.</p>
-</div></footer>
+<style>
+.key{display:flex;justify-content:space-between;font-size:14px;color:#526577}.key b,#days{color:#004eb3}.key span:last-child{color:#983d13}#cash{margin:12px 0;fill:#425569}#days{float:right}#plot #result{font-size:16px;font-weight:600;margin:8px 0}.sheet figcaption{margin-top:12px}
+@media(max-width:760px){.menu{display:grid;grid-template-columns:1fr 1fr}.menu button{margin:0;text-align:left;padding:9px 0}.menu button:first-child{grid-column:1/-1}.key{font-size:12px}#cash{font-size:19px}}
+</style><header class="w"><div id="home"><b><a href="#home">Apurv Gupta</a></b><nav><a href="#work">Projects</a><a href="#contact">About &amp; contact</a></nav></div></header>
+<main id="main"><div id="home-view" class="w">
+<div class="bio"><p>I study how patterns change over time, from corporate cash flows to passenger demand and equipment vibrations.</p><a href="mailto:apurvvgupta@gmail.com">apurvvgupta@gmail.com</a></div>
+<div class="menu" id="work" role="group" aria-label="Explore a project">
+<button>Treasury Pulse</button><button>Air travel</button><button>NeuroSync</button><button>Gait research</button><button>Credit risk</button></div>
+<section class="stage"><div><div class="tag" id="topic"></div><h1 id="question"></h1><p id="finding"></p><a id="detail">Read the case study →</a></div>
+<figure class="sheet"><div class="plothead"><span id="label"></span><select id="pick" aria-label="Chart options"></select></div><div id="plot"></div><figcaption id="caption" aria-live="polite"></figcaption></figure></section>
+</div><div id="case-view" hidden><article class="cs"><div class="w" id="case"></div></article></div>
 </main>
-
-<script>
+<footer class="w"><div class="contact" id="contact"><div><h2>About me</h2><p>I’m a Mathematics and Computing student at RGIPT, graduating in May 2027. At IIT Kharagpur, I worked with wearable sensor data. I’m looking for a data science internship in forecasting or predictive maintenance.</p></div>
+<div><a href="mailto:apurvvgupta@gmail.com">apurvvgupta@gmail.com</a><a href="https://github.com/ApurvvGupta">GitHub</a><a href="https://www.linkedin.com/in/apurv-gupta-1a9938240/">LinkedIn</a></div></div></footer><script>
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s);
@@ -221,30 +145,29 @@ const M=[
  {n:"Direct Ridge",mae:209691.8,rmse:268717.6,smape:8.75,pin:67136.9,fit:0.15,cov:82.1,cqr:75.0},
  {n:"MSTL + ETS",mae:302418.3,rmse:397036.5,smape:12.37,pin:128903.1,fit:1.66,cov:23.8,cqr:60.7}];
 const bars=(k,fmt)=>{const s=[...M].sort((a,b)=>a[k]-b[k]),mx=Math.max(...M.map(m=>m[k]))||1;return s.map((m,i)=>`<div class="r${i===0?' t':''}"><span>${m.n}</span><i style="width:${Math.max(m[k]/mx*100,.6).toFixed(1)}%"></i><em>${fmt(m[k])}</em></div>`).join('')};
-$('hbars').innerHTML=bars('smape',v=>v.toFixed(2));
-
-const W=[
- {id:"forecasting",t:"Air travel demand forecasting",y:"2026",role:"Individual project",res:"LightGBM cut forecast error 29% below seasonal naive across 8 models.",d:"A forecasting pipeline on real public data (2,912 days of TSA counts, 40,803 SFO rows), with a walk-forward backtest, calibrated intervals, hierarchy reconciliation and anomaly detection.",tech:"Python, SQLite, statsmodels, LightGBM, PyTorch, FastAPI, Streamlit"},
+const W=[{id:"treasury",t:"Treasury Pulse"},
+ {id:"forecasting",t:"Air travel demand forecasting",y:"2026",role:"Individual project",res:"LightGBM reduced mean absolute error by 29% against the seasonal naive baseline.",d:"A forecasting pipeline on real public data (2,912 days of TSA counts, 40,803 SFO rows), with a walk-forward backtest, calibrated intervals, hierarchy reconciliation and anomaly detection.",tech:"Python, SQLite, statsmodels, LightGBM, PyTorch, FastAPI, Streamlit"},
  {id:"neurosync",t:"NeuroSync: edge AI for predictive maintenance",y:"July 2026",role:"Hackathon project, 24 hours",res:"Top 8 National Finalist, Qualcomm Snapdragon Hackathon.",d:"Offline fault monitoring for oil and gas equipment: a C++ risk score on the microcontroller, a Random Forest on ONNX at the edge, and a local LLM that drafts repair steps.",tech:"C++, Python, scikit-learn, ONNX, Ollama, WebSockets, Streamlit"},
- {id:"gait",t:"IMU gait analysis pipeline, IIT Kharagpur",y:"May to July 2026",role:"Research intern, data pipeline",res:"Analysis time cut from 1 week to 1 day; paper accepted at IEEE INDICON 2026.",d:"Processing for Xsens motion-capture data behind a wearable haptic feedback study: filtering, gait event detection, feature extraction and statistical validation.",tech:"Python, pandas, NumPy, SciPy"},
+ {id:"gait",t:"IMU gait analysis pipeline, IIT Kharagpur",y:"May to July 2026",role:"Research intern, data pipeline",res:"Analysis dropped from a week to a day. IEEE INDICON 2026 accepted the paper.",d:"Processing for Xsens motion-capture data behind a wearable haptic feedback study: filtering, gait event detection, feature extraction and statistical validation.",tech:"Python, pandas, NumPy, SciPy"},
  {id:"credit-risk",t:"Credit risk early warning with drift monitoring",y:"2026",role:"Individual project",res:"ROC-AUC 0.87, PSI drift monitoring, 54 automated tests.",d:"A scoring service that compares three models, calibrates probabilities and warns when incoming data drifts from the training data.",tech:"Python, scikit-learn, LightGBM, FastAPI, PostgreSQL, GitHub Actions"}];
-$('worklist').innerHTML=W.map(w=>`<div class="item"><div><h3>${w.t}</h3><p class="meta">${w.y} · ${w.role}</p></div><div><p class="res">${w.res}</p><p>${w.d}</p><p class="tech">${w.tech}</p><a class="more" href="#${w.id}">Read the case study</a></div></div>`).join('');
-
-const E=[
- {o:"IIT Kharagpur",r:"Summer Research Intern",t:"May to July 2026",p:"Gait analysis for a wearable haptic feedback study was slowed by manual processing of motion-capture files.",c:"Built the Python pipeline for Xsens IMU data and ran the statistical validation; helped calibrate and test the wearable and its BLE link.",o2:"Analysis time cut from 1 week to 1 day; results in a paper accepted at IEEE INDICON 2026.",tech:"Python, pandas, NumPy, SciPy"},
- {o:"Polluxa",r:"Product Intern",t:"May to July 2026",p:"The company's AI agent needed testing against real user behaviour before release.",c:"Ran the agent through normal, edge-case and failure scenarios, checking answer quality, task completion and reliability.",o2:"Each failure reported with steps to reproduce, turned into a prioritised list of fixes for the product team.",tech:"LLM agent evaluation"},
- {o:"KrishiCentral (KKTrade app)",r:"Backend Developer Intern",t:"June to August 2025",p:"An agri-trade app needed a backend for vendor onboarding and secure login.",c:"Built the backend in Java and Spring Boot and deployed REST APIs on Microsoft Azure; tested authentication and error handling with Postman.",o2:"OTP login and vendor onboarding live, connecting the frontend and the MongoDB database.",tech:"Java, Spring Boot, MongoDB, Azure, Postman"},
- {o:"MANIT Bhopal, Centre of Excellence in Product Design and Smart Manufacturing",r:"Summer Intern",t:"June to July 2025",p:"Testing whether a low-cost wearable could improve posture awareness in daily use.",c:"Co-developed the wearable and its app, and ran a 7-day user pilot.",o2:"Users wore it 21.3 hours a day on average; 89% reported better posture awareness.",tech:"Wearable prototyping, user study"}];
-$('explist').innerHTML=E.map(e=>`<div class="item"><div><h3>${e.r}</h3><p class="meta">${e.o}<br>${e.t}</p></div><div><p>${e.p}</p><p>${e.c}</p><p class="res" style="font-weight:500">${e.o2}</p><p class="tech">${e.tech}</p></div></div>`).join('');
-
-const L=[["General Secretary, Science and Technology Council, RGIPT","August 2025 to April 2026 · coordinated 5 clubs and 50+ members"],["Fest Coordinator, URJOTSAV 2025","Led 250+ students across teams to run 30+ events; helped raise Rs 12 lakh in sponsorship"],["Tinkering Lab Head","August 2024 to August 2025 · guided 15+ students"],["Top 8 National Finalist, Qualcomm Snapdragon Hackathon","July 2026 · demonstrated a working hardware and AI prototype at the national finale"],["1st Runner-Up, IEEE RGIPT Kode Kurrent","March 2025 · algorithmic trading bot competition"],["National Entrepreneurship Challenge, E-Summit, IIT Bombay","Represented RGIPT in 2024 and 2025"],["IEEE conference papers","Two papers accepted, INDICON 2026 and INDISCON 2026"]];
-$('lead').innerHTML=L.map(l=>`<li><b>${l[0]}</b><span>${l[1]}</span></li>`).join('');
-
 const sec=(h,html)=>`<h2>${h}</h2><div>${html}</div>`;
 const fmtN=v=>Math.round(v).toLocaleString('en-US');
 const K={mae:["MAE",fmtN,"Mean absolute error, passengers per day."],rmse:["RMSE",fmtN,"Root mean squared error, which punishes big misses harder."],smape:["sMAPE",v=>v.toFixed(2)+'%',"Symmetric percentage error."],pin:["Pinball loss",fmtN,"Quality of the 10% to 90% quantile forecasts."],fit:["Fit time",v=>v.toFixed(2)+' s',"Seconds to train per window."]};
 
 const C={
+treasury:()=>`
+<a class="back" href="#work">Back to the interactive example</a>
+<h1>Treasury Pulse</h1>
+<p class="sum">A corporate cash forecast has to answer two questions. How low could the balance fall, and when might that happen?</p>
+<div class="facts"><span><b>Forecast horizon</b> 30 days</span><span><b>Scope</b> 10 entities</span><span><b>Tools</b> Python, pandas, Prophet</span></div>
+<div class="body">
+${sec("The timing problem",'<p>An invoice due on Thursday may settle on Monday. If payroll clears on Friday, a healthy month-end balance can hide a shortfall. The interactive example isolates that timing effect with fictional daily amounts.</p>')}
+${sec("From invoices to cash",'<p>Treasury Pulse estimates payment failure risk using hierarchical empirical Bayes. When a counterparty has little history, the estimate draws more heavily on broader payment patterns.</p><p>The model discounts expected receipts for risk, then spreads them across likely settlement dates using historical delays for each payment frequency. Scheduled outflows use the same timing logic without the risk discount.</p>')}
+${sec("Forecasting the balance",'<p>Prophet estimates daily net cash flow using weekly, monthly and quarterly patterns, calendar indicators, and scheduled inflows and outflows. Adding each day’s net flow to the previous close gives the next closing balance.</p><p>Each Monte Carlo simulation accumulates a separate path of daily flows. The 10th and 90th percentiles of the resulting balances form an 80% forecast interval for each day.</p>')}
+${sec("What the tests showed",'<p>The project report compares 30-day forecasts from three historical cutoffs across ten entities. Each run used only observations before its cutoff for training.</p><figure><table><thead><tr><th>Forecast</th><th>RMSE</th></tr></thead><tbody><tr><td>Scheduled flows only</td><td>8.06M</td></tr><tr><td>Full model</td><td>5.85M</td></tr></tbody></table><figcaption>Reported root mean squared error in local currency units. Lower is better. The full model reduced this error by about 27% in the comparison.</figcaption></figure><p>The report gives a median absolute percentage error of 5.44%. The 80% interval covered 86.6% of observed outcomes, suggesting the bands may be wider than needed.</p>')}
+${sec("Limits",'<p>Three cutoffs give limited evidence about performance in different seasons. A longer evaluation would measure missed reserve breaches and false alarms by entity. The homepage example uses simple arithmetic on synthetic data and does not run the forecasting model.</p><p class="mute">Source · Treasury Pulse project report, sections 4–6 and 11, tables 11–12.</p>')}
+</div>`,
+
 forecasting:()=>`
 <a class="back" href="#work">Back to selected work</a>
 <h1>Air travel demand forecasting</h1>
@@ -302,7 +225,7 @@ ${sec("Outcomes",`<div class="scroll"><table class="stack"><thead><tr><th>Measur
 ${sec("Testing",`<p>54 automated tests (46 pytest, 8 xUnit) and a 4-job CI pipeline on GitHub Actions.</p>`)}
 ${sec("Limitations",`<ul><li>Public benchmark datasets, not live lending data.</li><li>Drift is detected, but retraining is still a manual step.</li></ul>`)}
 </div>`};
-const ORDER=["forecasting","neurosync","gait","credit-risk"];
+const ORDER=["treasury","forecasting","neurosync","gait","credit-risk"];
 
 const wire=id=>{
  if(id==="forecasting"){
@@ -321,9 +244,53 @@ const wire=id=>{
   $('gain').innerHTML=G.map(g=>`<div class="g"><div><span>${g[0]}</span><span><b>${g[1]}</b> <span class="mute">${g[2]}</span></span></div><i style="width:${g[3]/58*100}%"></i></div>`).join('');
  }
 };
+
+const pages=[
+['Treasury Pulse · Cash forecasting','What if a payment arrives late?','A supplier payment can drain cash before a customer pays. Move a ₹6 lakh receipt past its due date and watch the gap open up, even though the final balance stays the same.','Daily closing cash · ₹ lakh',[]],
+['Forecasting · US air travel','Which forecast is closest to actual demand?','It depends on how you measure error. LightGBM cut average absolute error by 29% against the seasonal baseline. When I gave larger misses more weight, the GRU came out ahead.','Eight models, six test windows',['MAE','RMSE','sMAPE']],
+['NeuroSync · Industrial IoT','Can a machine flag a fault offline?','Our team built a prototype that processed sensor readings locally and classified faults on an edge PC. Try changing the alert threshold to see which vibration peaks it catches.','Simulated vibration signal',[]],
+['IIT Kharagpur · FootTrain','How much higher did the foot clear the ground?','I processed motion data from six people wearing a walker boot. After retraining, minimum toe clearance increased by 58%. The small sample limits how far we can generalise.','Change after retraining',['Toe clearance','Foot angle','Step length']],
+['Credit risk · Model evaluation','Does the model hold up on new data?','I trained three classifiers on 150,000 borrower records. The best model ranked borrowers less accurately on a second dataset. I added monitoring to flag shifts in incoming data.','ROC-AUC across datasets',[]]];
+let current=0;
+const pick=$('pick'),plot=$('plot'),cap=$('caption');
+function draw(){
+ const k=Math.max(0,pick.selectedIndex);
+ if(current===0){
+ plot.innerHTML=`<div class="key"><span>━ On time</span><b>━ Scenario</b><span>┄ Reserve</span></div><svg id="cash" role="img" aria-label="Daily balances over ten days in lakhs of rupees" viewBox="0 0 460 212"></svg><label for="delay">Receipt delay <output id="days"></output></label><input id="delay" type="range" min="0" max="5" value="3" step="1"><p id="result"></p>`;
+ const update=()=>{
+ const delay=+$('delay').value;
+ const series=d=>[10,9,8,8,3,2,4,5,4,6].map((v,i)=>v+(i>=3+d?6:0));
+ const base=series(0),scenario=series(delay),low=Math.min(...scenario),gap=Math.max(0,5-low);
+ const x=i=>38+45*i,y=v=>177-11*v;
+ const line=(a,c,d)=>`<polyline points="${a.map((v,i)=>x(i)+','+y(v)).join(' ')}" fill="none" stroke="${c}" stroke-width="3" stroke-dasharray="${d}"/>`;
+ $('cash').innerHTML=[0,5,10,15].map(v=>`<path d="M38 ${y(v)}H443" stroke="${v===5?'#a74619':'#ced9e2'}" stroke-dasharray="${v===5?'5 4':'none'}"/><text x="4" y="${y(v)+5}">${v}</text>`).join('')+line(base,'#8393a3','none')+line(scenario,'#004eb3','none')+scenario.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="4" fill="${v<5?'#a74619':'#004eb3'}"/><text x="${x(i)}" y="201" text-anchor="middle">${i+1}</text>`).join('');
+ $('days').textContent=delay+' day'+(delay===1?'':'s');
+ $('result').textContent='Day '+(scenario.indexOf(low)+1)+' low of ₹'+low+' lakh. '+(gap?'₹'+gap+' lakh below reserve.':'Reserve maintained.');
+ cap.textContent='Illustration only · Fictional amounts. Receipt on day '+(4+delay)+', reserve ₹5 lakh, day 10 close ₹12 lakh.';
+ };$('delay').oninput=update;update();
+ }else if(current===1){
+ const key=['mae','rmse','smape'][k];
+ plot.innerHTML=bars(key,K[key][1]);
+ cap.textContent=['Mean absolute error in passengers per day. Lower is better.','Root mean squared error in passengers per day. Large misses count more.','Symmetric mean absolute percentage error. Lower is better.'][k];
+ }else if(current===2){
+ const samples=Array.from({length:240},(_,i)=>Math.abs(Math.sin(i*1.73))*(12+8*Math.sin(i*.14)+[45,119,188].reduce((v,x,j)=>v+[48,77,36][j]*Math.exp(-((i-x)**2)/42),0)));
+ plot.innerHTML='<svg viewBox="0 0 480 205" role="img" aria-label="Simulated amplitude with an adjustable threshold"><path stroke="#9badbf" d="M0 200H480 M0 100H480"/><path stroke="#004eb3" stroke-width="2" fill="none" d="M'+samples.map((a,i)=>[i*2,200-2*a].join(',')).join(' L')+'"/><path id="limit" stroke="#ae4112" stroke-width="2" stroke-dasharray="5 4"/></svg><label for="level">Alert threshold · <output id="out"></output></label><input type="range" id="level" min="10" max="95" value="50">';
+ const update=()=>{const v=+$('level').value;$('out').textContent=v+' units';$('limit').setAttribute('d','M0 '+(200-2*v)+'H480');cap.textContent=samples.filter(a=>a>v).length+' of 240 samples exceed the threshold. This illustration uses synthetic values and a simple rule, independent of the prototype’s classifier.'};
+ $('level').oninput=update;update();
+ }else{
+ const gait=current===3, v=[58,39.8,8][k];
+ const points=gait?[['Before',100],['After',100+v]]:[['First dataset',.87],['Second dataset',.80]];
+ plot.innerHTML=points.map(([n,x],i)=>'<div style="margin:26px 0">'+n+'<b style="float:right">'+(gait?x:x.toFixed(2))+'</b><div style="background:#dae3eb;margin-top:8px"><div style="height:22px;background:'+(i?'#004eb3':'#8095ac')+';width:'+x/(gait?160:1)*100+'%"></div></div></div>').join('');
+ cap.textContent=gait?'Before = 100. '+pick.value+' increased by '+v+'% ('+['p = 0.009','p < 0.001','p = 0.026'][k]+'). Paired tests, six participants.':'ROC-AUC fell by 0.07. A score of 0.50 represents random ranking, and 1.00 represents perfect ranking.';
+ }}
+const controls=[...document.querySelectorAll('.menu button')];
+function display(i){current=i;controls.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+ const p=pages[i];['topic','question','finding','label'].forEach((id,j)=>$(id).textContent=p[j]);
+ $('detail').href='#'+ORDER[i];pick.hidden=!p[4].length;pick.innerHTML=p[4].map(t=>'<option>'+t+'</option>').join('');draw()}
+controls.forEach((b,i)=>b.onclick=()=>display(i));pick.onchange=draw;display(0);
 const route=()=>{
- const h=decodeURIComponent(location.hash.slice(1));
- if(C[h]){
+ const h=location.hash.slice(1);
+ if(ORDER.includes(h)){display(ORDER.indexOf(h));
   const i=ORDER.indexOf(h),nx=ORDER[(i+1)%ORDER.length];
   $('case').innerHTML=C[h]()+`<div class="nextp"><a href="#work">All selected work</a><a href="#${nx}">Next case study: ${W.find(w=>w.id===nx).t}</a></div>`;
   wire(h);$('home-view').hidden=true;$('case-view').hidden=false;window.scrollTo(0,0);
@@ -336,5 +303,4 @@ const route=()=>{
 addEventListener('hashchange',route);route();
 }
 </script>
-</body>
-</html>
+</body></html>
